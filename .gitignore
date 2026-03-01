@@ -1,0 +1,33 @@
+# Subprojects managed via git submodule
+animatable_3DGS/
+ml_hug/
+
+# Large data / model files (share separately)
+animatable_dataset/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+*.so
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code local config
+.claude/
+
+# System
+.DS_Store
+
+# Old docs
+readme.docx

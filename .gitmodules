@@ -1,0 +1,9 @@
+[submodule "animatable_3DGS/AnimatableGaussians"]
+	path = animatable_3DGS/AnimatableGaussians
+	url = https://github.com/Oreo0421/AnimatableGaussians.git
+[submodule "ml_hug/ml-hugs"]
+	path = ml_hug/ml-hugs
+	url = https://github.com/Oreo0421/ml-hugs.git
+[submodule "animatable_3DGS/anima_yu/AnimatableGaussians"]
+	path = animatable_3DGS/anima_yu/AnimatableGaussians
+	url = https://github.com/yu-jingrui/AnimatableGaussians.git
